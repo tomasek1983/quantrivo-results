@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "generated_at_utc": "2026-12-02T09:04:07+00:00",
+  "mode": "PAPER TRADING",
+  "v4": {
+    "available": true,
+    "closed_trades": 3,
+    "wins": 0,
+    "losses": 3,
+    "win_rate_pct": 0,
+    "net_pnl_eur": -4.560739
+  },
+  "v5": {
+    "available": true,
+    "closed_trades": 2,
+    "wins": 0,
+    "losses": 2,
+    "win_rate_pct": 0,
+    "net_pnl_eur": -0.978381
+  },
+  "combined_v4_v5": {
+    "closed_trades": 5,
+    "wins": 0,
+    "losses": 5,
+    "net_pnl_eur": -5.53912,
+    "separate_simulated_accounts": true
+  },
+  "v6": {
+    "available": true,
+    "records": 3333,
+    "decisions": {
+      "REJECT": 3325,
+      "WATCH": 2,
+      "BUY_CANDIDATE": 6
+    },
+    "chains": {
+      "solana": 1174,
+      "base": 1079,
+      "ethereum": 1080
+    },
+    "rejected_records": 3325,
+    "rejected_file_available": true,
+    "latest_event_utc": "2026-12-02T09:03:21+00:00",
+    "closed_trades": 0,
+    "closed_trade_file_available": true,
+    "pnl_available": false
+  }
+}
