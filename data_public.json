@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-02T13:02:30+00:00",
+  "generated_at_utc": "2026-12-02T13:17:30+00:00",
   "mode": "PAPER TRADING",
   "v4": {
     "available": true,
@@ -12,75 +12,75 @@
   },
   "v5": {
     "available": true,
-    "closed_trades": 5,
+    "closed_trades": 6,
     "wins": 0,
-    "losses": 5,
+    "losses": 6,
     "win_rate_pct": 0.0,
-    "net_pnl_eur": -2.555083
+    "net_pnl_eur": -3.320078
   },
   "combined_v4_v5": {
-    "closed_trades": 8,
+    "closed_trades": 9,
     "wins": 0,
-    "losses": 8,
-    "net_pnl_eur": -7.115822,
+    "losses": 9,
+    "net_pnl_eur": -7.880817,
     "separate_simulated_accounts": true
   },
   "v6": {
     "available": true,
-    "records": 8008,
+    "records": 8309,
     "decisions": {
-      "REJECT": 7967,
+      "REJECT": 8268,
       "WATCH": 2,
       "BUY_CANDIDATE": 39
     },
     "chains": {
-      "solana": 3341,
-      "base": 2420,
-      "ethereum": 2247
+      "solana": 3516,
+      "base": 2498,
+      "ethereum": 2295
     },
-    "rejected_records": 7967,
+    "rejected_records": 8268,
     "rejected_file_available": true,
-    "latest_event_utc": "2026-12-02T13:01:56+00:00",
+    "latest_event_utc": "2026-12-02T13:17:29+00:00",
     "closed_trades": 0,
     "closed_trade_file_available": true,
     "pnl_available": false
   },
   "v6_1": {
     "available": true,
-    "records": 8008,
+    "records": 8309,
     "decisions": {
-      "REJECT": 7967,
+      "REJECT": 8268,
       "WATCH": 2,
       "BUY_CANDIDATE": 39
     },
     "chains": {
-      "solana": 3341,
-      "base": 2420,
-      "ethereum": 2247
+      "solana": 3516,
+      "base": 2498,
+      "ethereum": 2295
     },
-    "rejected_records": 7967,
+    "rejected_records": 8268,
     "rejected_file_available": true,
-    "latest_event_utc": "2026-12-02T13:01:56+00:00",
+    "latest_event_utc": "2026-12-02T13:17:29+00:00",
     "closed_trades": 0,
     "closed_trade_file_available": true,
     "pnl_available": false
   },
   "v6_2": {
     "available": true,
-    "records": 2568,
+    "records": 2869,
     "decisions": {
-      "REJECT": 2550,
-      "WATCH": 9,
+      "REJECT": 2850,
+      "WATCH": 10,
       "BUY_CANDIDATE": 9
     },
     "chains": {
-      "solana": 1510,
-      "ethereum": 394,
-      "base": 664
+      "solana": 1662,
+      "ethereum": 459,
+      "base": 748
     },
-    "rejected_records": 2550,
+    "rejected_records": 2850,
     "rejected_file_available": true,
-    "latest_event_utc": "2026-12-02T13:01:54+00:00",
+    "latest_event_utc": "2026-12-02T13:17:30+00:00",
     "closed_trades": 2,
     "closed_trade_file_available": true,
     "pnl_available": false
