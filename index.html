@@ -6,7 +6,7 @@
 *{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 50% -20%,#12313a 0,transparent 55%),var(--bg);color:var(--text);font:16px/1.55 system-ui,sans-serif}
 main{max-width:1080px;margin:auto;padding:36px 20px 70px}.top{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}.brand{font-weight:800;letter-spacing:.14em;color:var(--accent)}.status{border:1px solid #12675e;color:#73e5d6;padding:6px 11px;border-radius:99px;font-size:12px;letter-spacing:.09em}
 h1{font-size:clamp(34px,6vw,58px);line-height:1.04;margin:54px 0 12px;letter-spacing:-.04em}h1 span{color:var(--accent)}.lead{color:var(--muted);max-width:690px;margin:0 0 26px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}.card{background:linear-gradient(145deg,#13202e,#0c131d);border:1px solid var(--line);border-radius:16px;padding:20px}.card h2{font-size:15px;color:#c6d6e5;margin:0 0 12px}.metric{font-size:34px;font-weight:750;letter-spacing:-.04em}.negative{color:var(--bad)}.positive{color:var(--good)}.muted{color:var(--muted)}.section{margin-top:34px}.section h2{font-size:22px;margin:0 0 14px}.tablewrap{overflow:auto;border:1px solid var(--line);border-radius:14px}table{width:100%;border-collapse:collapse;min-width:560px;background:#0d1520}th,td{text-align:left;padding:13px 15px;border-bottom:1px solid var(--line)}th{color:var(--muted);font-size:12px;text-transform:uppercase;letter-spacing:.08em}tr:last-child td{border-bottom:0}.notice{border-left:3px solid var(--accent);padding:14px 17px;background:#0c1a21;border-radius:0 10px 10px 0;color:#c7d7e4}.footer{margin-top:40px;padding-top:20px;border-top:1px solid var(--line);color:var(--muted);font-size:13px}a{color:var(--accent)}.loading{font-size:13px;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px}.card{background:linear-gradient(145deg,#13202e,#0c131d);border:1px solid var(--line);border-radius:16px;padding:20px}.card h2{font-size:15px;color:#c6d6e5;margin:0 0 12px}.metric{font-size:34px;font-weight:750;letter-spacing:-.04em}.negative{color:var(--bad)}.positive{color:var(--good)}.muted{color:var(--muted)}.section{margin-top:34px}.section h2{font-size:22px;margin:0 0 14px}.tablewrap{overflow:auto;border:1px solid var(--line);border-radius:14px}table{width:100%;border-collapse:collapse;min-width:560px;background:#0d1520}th,td{text-align:left;padding:13px 15px;border-bottom:1px solid var(--line)}th{color:var(--muted);font-size:12px;text-transform:uppercase;letter-spacing:.08em}tr:last-child td{border-bottom:0}.notice{border-left:3px solid var(--accent);padding:14px 17px;background:#0c1a21;border-radius:0 10px 10px 0;color:#c7d7e4}.footer{margin-top:40px;padding-top:20px;border-top:1px solid var(--line);color:var(--muted);font-size:13px}.loading{font-size:13px;color:var(--muted)}a{color:var(--accent)}
 </style></head><body><main>
 <div class="top"><div class="brand">QUANTRIVO</div><div class="status">PAPER TRADING · SYMULACJA</div></div>
 <h1>Inteligentny handel.<br><span>Pełna kontrola.</span></h1>
@@ -16,35 +16,36 @@ h1{font-size:clamp(34px,6vw,58px);line-height:1.04;margin:54px 0 12px;letter-spa
 <section class="card"><h2>V4 Swing · wynik netto</h2><div class="metric" id="v4-pnl">—</div><div class="muted" id="v4-detail">—</div></section>
 <section class="card"><h2>V5 Scalper · wynik netto</h2><div class="metric" id="v5-pnl">—</div><div class="muted" id="v5-detail">—</div></section>
 <section class="card"><h2>V4 + V5 · łącznie</h2><div class="metric" id="total-pnl">—</div><div class="muted" id="total-detail">—</div></section>
-<section class="card"><h2>V6.1 Scanner · sygnały</h2><div class="metric" id="v6-records">—</div><div class="muted" id="v6-signal-detail">—</div></section></div>
-<section class="section"><h2>Wyniki botów</h2><div class="tablewrap"><table><thead><tr><th>Bot</th><th>Zamknięte transakcje</th><th>Wygrane</th><th>Przegrane</th><th>Wynik netto</th></tr></thead><tbody>
+</div>
+<section class="section"><h2>Wyniki transakcyjne</h2><div class="tablewrap"><table><thead><tr><th>Bot</th><th>Zamknięte transakcje</th><th>Wygrane</th><th>Przegrane</th><th>Wynik netto</th></tr></thead><tbody>
 <tr><td>V4 Swing</td><td id="v4-count">—</td><td id="v4-wins">—</td><td id="v4-losses">—</td><td id="v4-pnl-table">—</td></tr>
 <tr><td>V5 Scalper</td><td id="v5-count">—</td><td id="v5-wins">—</td><td id="v5-losses">—</td><td id="v5-pnl-table">—</td></tr>
 <tr><td><strong>Razem V4 + V5</strong></td><td id="total-count">—</td><td id="total-wins">—</td><td id="total-losses">—</td><td id="total-pnl-table">—</td></tr>
 </tbody></table></div><p class="muted">Suma V4 + V5 obejmuje dwie oddzielne symulacje, nie jeden wspólny portfel.</p></section>
-<section class="section"><h2>V6.1 · aktywność skanera</h2><div class="grid">
-<div class="card"><h2>Odrzucone</h2><div class="metric" id="v6-rejected">—</div></div><div class="card"><h2>Obserwowane</h2><div class="metric" id="v6-watch">—</div></div><div class="card"><h2>Kandydaci BUY</h2><div class="metric" id="v6-buy">—</div></div></div>
-<p class="muted" id="v6-chains">—</p><p class="muted" id="v6-trades">V6.1 nie jest raportowany jako P&amp;L z dziennika zdarzeń.</p></section>
-<section class="section"><div class="notice"><strong>Ważne ograniczenia</strong><br>To dane z symulacji PAPER TRADING. Mała próbka transakcji nie pozwala ocenić skuteczności strategii. Kandydat BUY nie oznacza wykonanego zakupu. Dashboard nie jest poradą inwestycyjną ani ofertą usług finansowych.</div></section>
-<div class="footer">Ostatni raport: <span id="updated-at">—</span>. Strona odświeża dane automatycznie co 60 sekund.<br><a href="https://quantrivo.pl/wyniki-testow/">Strona Quantrivo · Wyniki testów</a></div>
+<section class="section"><h2>Porównanie skanerów</h2><div class="grid">
+<div class="card"><h2>V6.1 · rekordy skanera</h2><div class="metric" id="v6-records">—</div><div class="muted" id="v6-decisions">—</div><p class="muted" id="v6-trades">—</p></div>
+<div class="card"><h2>V6.2 · Balanced Aggressive</h2><div class="metric" id="v6_2-records">—</div><div class="muted" id="v6_2-decisions">—</div><p class="muted" id="v6_2-trades">—</p></div>
+</div><p class="muted" id="scanner-chains">—</p></section>
+<section class="section"><div class="notice"><strong>Ważne ograniczenia</strong><br>V6.1 i V6.2 są skanerami testowymi. BUY_CANDIDATE nie oznacza zakupu ani otwartej pozycji. Liczba sygnałów nie jest miarą zyskowności; porównuj zamknięte transakcje po kosztach. Wszystkie dane oznaczają PAPER TRADING. Dashboard nie jest poradą inwestycyjną ani ofertą usług finansowych.</div></section>
+<div class="footer">Ostatni raport: <span id="updated-at">—</span>. Strona odświeża raport co 60 sekund.<br><a href="https://quantrivo.pl/wyniki-testow/">Strona Quantrivo · Wyniki testów</a></div>
 </main>
 <script>
 var fmt=new Intl.NumberFormat('pl-PL',{minimumFractionDigits:2,maximumFractionDigits:2}),ints=new Intl.NumberFormat('pl-PL');
 function put(id,v){var e=document.getElementById(id);if(e)e.textContent=v;}
 function money(v){if(v===null||v===undefined)return 'Brak danych';return (v>0?'+':v<0?'−':'')+fmt.format(Math.abs(v))+' €';}
 function setMoney(id,v){var e=document.getElementById(id);if(!e)return;e.textContent=money(v);e.classList.toggle('negative',typeof v==='number'&&v<0);e.classList.toggle('positive',typeof v==='number'&&v>0);}
+function scanner(v){v=v||{};var d=v.decisions||{};return {records:ints.format(v.records||0),decisions:ints.format(d.REJECT||0)+' REJECT · '+ints.format(d.WATCH||0)+' WATCH · '+ints.format(d.BUY_CANDIDATE||0)+' BUY_CANDIDATE',trades:ints.format(v.closed_trades||0)+' zamkniętych transakcji PAPER'};}
 async function loadReport(){try{
 var res=await fetch('./data_public.json?cache='+Date.now(),{cache:'no-store'});if(!res.ok)throw new Error('HTTP '+res.status);var d=await res.json();if(d.mode!=='PAPER TRADING'||d.schema_version!==1)throw new Error('Nieobsługiwany format raportu');
-var a=d.v4||{},b=d.v5||{},c=d.combined_v4_v5||{},s=d.v6||{},dec=s.decisions||{},ch=s.chains||{};
+var a=d.v4||{},b=d.v5||{},c=d.combined_v4_v5||{},s1=d.v6_1||d.v6||{},s2=d.v6_2||{};
 setMoney('v4-pnl',a.net_pnl_eur);put('v4-detail',ints.format(a.closed_trades||0)+' zamknięte · '+(a.wins||0)+' wygrane / '+(a.losses||0)+' przegrane');
 setMoney('v5-pnl',b.net_pnl_eur);put('v5-detail',ints.format(b.closed_trades||0)+' zamknięte · '+(b.wins||0)+' wygrane / '+(b.losses||0)+' przegrane');
-setMoney('total-pnl',c.net_pnl_eur);put('total-detail',ints.format(c.closed_trades||0)+' zamkniętych transakcji na dwóch oddzielnych symulacjach');
-put('v6-records',ints.format(s.records||0));put('v6-signal-detail',ints.format(dec.WATCH||0)+' WATCH · '+ints.format(dec.BUY_CANDIDATE||0)+' BUY_CANDIDATE · '+ints.format(dec.REJECT||0)+' REJECT');
+setMoney('total-pnl',c.net_pnl_eur);put('total-detail',ints.format(c.closed_trades||0)+' zamkniętych na dwóch symulacjach');
 ['v4','v5'].forEach(function(k){var x=d[k]||{};put(k+'-count',ints.format(x.closed_trades||0));put(k+'-wins',ints.format(x.wins||0));put(k+'-losses',ints.format(x.losses||0));put(k+'-pnl-table',money(x.net_pnl_eur));});
 put('total-count',ints.format(c.closed_trades||0));put('total-wins',ints.format(c.wins||0));put('total-losses',ints.format(c.losses||0));put('total-pnl-table',money(c.net_pnl_eur));
-put('v6-rejected',ints.format(s.rejected_records||0));put('v6-watch',ints.format(dec.WATCH||0));put('v6-buy',ints.format(dec.BUY_CANDIDATE||0));
-put('v6-chains','Skanowanie według sieci: Solana '+ints.format(ch.solana||0)+' · Base '+ints.format(ch.base||0)+' · Ethereum '+ints.format(ch.ethereum||0)+'.');
-put('v6-trades','Zamknięte transakcje V6.1: '+ints.format(s.closed_trades||0)+'. P/L nie jest wyliczany z dziennika skanera.');
+var x1=scanner(s1),x2=scanner(s2);put('v6-records',x1.records);put('v6-decisions',x1.decisions);put('v6-trades',x1.trades);
+put('v6_2-records',x2.records);put('v6_2-decisions',s2.available?x2.decisions:'Oczekiwanie na pierwsze uruchomienie');put('v6_2-trades',x2.trades);
+var ch1=s1.chains||{},ch2=s2.chains||{};put('scanner-chains','V6.1 — Solana '+ints.format(ch1.solana||0)+' · Base '+ints.format(ch1.base||0)+' · Ethereum '+ints.format(ch1.ethereum||0)+' | V6.2 — Solana '+ints.format(ch2.solana||0)+' · Base '+ints.format(ch2.base||0)+' · Ethereum '+ints.format(ch2.ethereum||0));
 var dt=new Date(d.generated_at_utc);put('updated-at',isNaN(dt.getTime())?d.generated_at_utc:dt.toLocaleString('pl-PL',{timeZone:'Europe/Warsaw'}));put('load-status','Raport wczytany. Automatyczne odświeżanie co 60 sekund.');
 }catch(e){put('load-status','Nie udało się odczytać raportu: '+e.message);}}
 loadReport();setInterval(loadReport,60000);
