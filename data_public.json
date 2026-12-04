@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-04T09:17:29+00:00",
+  "generated_at_utc": "2026-12-04T09:32:29+00:00",
   "mode": "PAPER TRADING",
   "v4": {
     "available": true,
@@ -12,17 +12,17 @@
   },
   "v5": {
     "available": true,
-    "closed_trades": 6,
+    "closed_trades": 7,
     "wins": 0,
-    "losses": 6,
+    "losses": 7,
     "win_rate_pct": 0.0,
-    "net_pnl_eur": -3.320078
+    "net_pnl_eur": -10.946388
   },
   "combined_v4_v5": {
-    "closed_trades": 9,
+    "closed_trades": 10,
     "wins": 0,
-    "losses": 9,
-    "net_pnl_eur": -7.880817,
+    "losses": 10,
+    "net_pnl_eur": -15.507127,
     "separate_simulated_accounts": true
   },
   "v6": {
