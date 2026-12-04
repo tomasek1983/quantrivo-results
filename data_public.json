@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-03T14:17:31+00:00",
+  "generated_at_utc": "2026-12-04T07:52:31+00:00",
   "mode": "PAPER TRADING",
   "v4": {
     "available": true,
@@ -27,60 +27,60 @@
   },
   "v6": {
     "available": true,
-    "records": 11247,
+    "records": 11439,
     "decisions": {
-      "REJECT": 11206,
+      "REJECT": 11398,
       "WATCH": 2,
       "BUY_CANDIDATE": 39
     },
     "chains": {
-      "solana": 5135,
-      "base": 3299,
-      "ethereum": 2813
+      "solana": 5257,
+      "base": 3335,
+      "ethereum": 2847
     },
-    "rejected_records": 11206,
+    "rejected_records": 11398,
     "rejected_file_available": true,
-    "latest_event_utc": "2026-12-03T14:17:15+00:00",
+    "latest_event_utc": "2026-12-03T14:26:49+00:00",
     "closed_trades": 0,
     "closed_trade_file_available": true,
     "pnl_available": false
   },
   "v6_1": {
     "available": true,
-    "records": 11247,
+    "records": 11439,
     "decisions": {
-      "REJECT": 11206,
+      "REJECT": 11398,
       "WATCH": 2,
       "BUY_CANDIDATE": 39
     },
     "chains": {
-      "solana": 5135,
-      "base": 3299,
-      "ethereum": 2813
+      "solana": 5257,
+      "base": 3335,
+      "ethereum": 2847
     },
-    "rejected_records": 11206,
+    "rejected_records": 11398,
     "rejected_file_available": true,
-    "latest_event_utc": "2026-12-03T14:17:15+00:00",
+    "latest_event_utc": "2026-12-03T14:26:49+00:00",
     "closed_trades": 0,
     "closed_trade_file_available": true,
     "pnl_available": false
   },
   "v6_2": {
     "available": true,
-    "records": 5807,
+    "records": 5999,
     "decisions": {
-      "REJECT": 5752,
-      "WATCH": 46,
+      "REJECT": 5943,
+      "WATCH": 47,
       "BUY_CANDIDATE": 9
     },
     "chains": {
-      "solana": 3282,
-      "ethereum": 992,
-      "base": 1533
+      "solana": 3390,
+      "ethereum": 1026,
+      "base": 1583
     },
-    "rejected_records": 5752,
+    "rejected_records": 5943,
     "rejected_file_available": true,
-    "latest_event_utc": "2026-12-03T14:17:15+00:00",
+    "latest_event_utc": "2026-12-03T14:26:52+00:00",
     "closed_trades": 2,
     "closed_trade_file_available": true,
     "pnl_available": false
