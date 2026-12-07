@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-07T08:17:30+00:00",
+  "generated_at_utc": "2026-12-07T08:32:35+00:00",
   "mode": "PAPER TRADING",
   "v4": {
     "available": true,
@@ -67,20 +67,20 @@
   },
   "v6_2": {
     "available": true,
-    "records": 5999,
+    "records": 6071,
     "decisions": {
-      "REJECT": 5943,
+      "REJECT": 6015,
       "WATCH": 47,
       "BUY_CANDIDATE": 9
     },
     "chains": {
-      "solana": 3390,
-      "ethereum": 1026,
-      "base": 1583
+      "solana": 3414,
+      "ethereum": 1050,
+      "base": 1607
     },
-    "rejected_records": 5943,
+    "rejected_records": 6015,
     "rejected_file_available": true,
-    "latest_event_utc": "2026-12-03T14:26:52+00:00",
+    "latest_event_utc": "2026-12-07T08:31:54+00:00",
     "closed_trades": 2,
     "closed_trade_file_available": true,
     "pnl_available": false
